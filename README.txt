@@ -1,4 +1,5 @@
-静态个人主页
+静态个人主页入口：
+https://tools.laishoupeng.xyz/
 
 文件：
 - index.html
