@@ -9,14 +9,14 @@
   <link rel="icon" href="/favicon.ico" sizes="64x64" type="image/x-icon">
   <meta name="theme-color" content="#f4f1e9">
   <title>Laishoupeng 科研工具箱｜神经科学与生物实验在线工具</title>
-  <meta name="description" content="面向神经科学与生物实验的在线科研工具箱，提供小鼠脑图谱、行为观察、离心机配平、TDMS 钙信号波形查看以及 von Frey 50% PWT 批量计算工具。">
-  <meta name="keywords" content="科研工具箱,小鼠神经科学,小鼠脑图谱,立体定位,行为观察记录,离心机配平,TDMS查看器,钙信号波形,von Frey,50% PWT计算器">
+  <meta name="description" content="面向神经科学与生物实验的在线科研工具箱，提供小鼠脑图谱、行为观察、离心机配平、TDMS 钙信号波形查看、von Frey 50% PWT 批量计算和 qPCR 相对表达分析工具。">
+  <meta name="keywords" content="科研工具箱,小鼠神经科学,小鼠脑图谱,立体定位,行为观察记录,离心机配平,TDMS查看器,钙信号波形,von Frey,50% PWT计算器,qPCR,ΔΔCt,QuantStudio 5">
 
   <link rel="canonical" href="https://tools.laishoupeng.xyz/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Laishoupeng 科研工具箱">
   <meta property="og:title" content="Laishoupeng 科研工具箱｜神经科学与生物实验在线工具">
-  <meta property="og:description" content="脑图谱、行为观察、离心机配平、TDMS 波形查看和 von Frey 50% PWT 计算工具。">
+  <meta property="og:description" content="脑图谱、行为观察、离心机配平、TDMS 波形查看、von Frey 50% PWT 计算和 qPCR 相对表达分析工具。">
   <meta property="og:url" content="https://tools.laishoupeng.xyz/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -36,7 +36,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">SELECTED WORK</p>
       <h1 id="page-title">Tools.</h1>
-      <p class="hero-note">五个已经上线的小工具。</p>
+      <p class="hero-note">六个已经上线的小工具。</p>
     </section>
 
     <section class="tools" aria-label="在线工具列表">
@@ -198,6 +198,34 @@
           <p class="tool-kicker">VON FREY UP-DOWN</p>
           <h2>50% PWT 计算器</h2>
           <p>校验 Up-Down 序列，单次或批量计算机械缩足阈值，结果可直接复制回 Excel。</p>
+        </div>
+
+        <span class="tool-link">打开工具 <span aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="tool-card qpcr-card" href="/qpcr-analysis/">
+        <div class="card-topline">
+          <span class="tool-index">06</span>
+          <span class="live-status"><i></i> ONLINE</span>
+        </div>
+
+        <div class="tool-visual qpcr-visual" aria-hidden="true">
+          <span class="qpcr-result-chip">2⁻ΔΔCt</span>
+          <div class="qpcr-chart">
+            <div class="qpcr-ticks"><span>3</span><span>2</span><span>1</span><span>0</span></div>
+            <div class="qpcr-plot">
+              <div class="qpcr-control-line"></div>
+              <div class="qpcr-column" style="--bar:33.33%;--color:#8278ca;--error:13px"><span class="qpcr-bar"></span><span class="qpcr-label">Control</span></div>
+              <div class="qpcr-column" style="--bar:76%;--color:#6da69d;--error:19px"><span class="qpcr-bar"></span><span class="qpcr-label">Group A</span></div>
+              <div class="qpcr-column" style="--bar:21%;--color:#d4a36f;--error:9px"><span class="qpcr-bar"></span><span class="qpcr-label">Group B</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-content">
+          <p class="tool-kicker">QPCR STUDIO</p>
+          <h2>qPCR 相对表达分析</h2>
+          <p>导入 QuantStudio™ 5 的 Excel 数据，计算 2⁻ΔΔCt，跨板比较扩增与熔解曲线，导出分析结果。</p>
         </div>
 
         <span class="tool-link">打开工具 <span aria-hidden="true">↗</span></span>

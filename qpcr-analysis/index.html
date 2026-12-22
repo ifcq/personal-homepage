@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>qPCR Studio · 相对表达分析</title>
+  <meta name="description" content="适用于 QuantStudio™ 5 的本地 qPCR 数据分析工具，支持 2⁻ΔΔCt 计算、跨板扩增与熔解曲线查看及 Excel、PNG 导出。">
+  <link rel="canonical" href="https://tools.laishoupeng.xyz/qpcr-analysis/">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="工作区导航">
+    <a class="brand" href="/" title="返回科研工具箱" aria-label="返回科研工具箱"><div class="brand-icon"><span></span><span></span><span></span></div><div><strong>qPCR Studio</strong><small>相对表达分析</small></div></a>
+    <button class="workspace" id="projectButton"><span class="workspace-icon">Q</span><span><strong id="projectName">示例实验</strong><small id="projectDetail">本地工作区</small></span><span class="workspace-chevron">⌄</span></button>
+    <div class="nav-caption">工作区</div>
+    <nav id="navigation">
+      <button data-tab="overview" class="nav-item active"><span class="nav-icon">▥</span> 分析概览 <span class="nav-key">1</span></button>
+      <button data-tab="samples" class="nav-item"><span class="nav-icon">▤</span> 样本分组 <span class="nav-key">2</span></button>
+      <button data-tab="wells" class="nav-item"><span class="nav-icon">▦</span> 原始孔位 <span class="nav-key">3</span></button>
+      <button data-tab="curves" class="nav-item"><span class="nav-icon">∿</span> 扩增 &amp; 熔解曲线 <span class="nav-key">4</span></button>
+      <button data-tab="settings" class="nav-item"><span class="nav-icon">⚙</span> 计算设置 <span class="nav-key">5</span></button>
+    </nav>
+    <div class="nav-caption files-caption">导入文件 <button class="small-icon" id="sideImport" title="导入文件" aria-label="导入文件">＋</button></div>
+    <div id="fileList" class="file-list"></div>
+    <button class="side-link" id="loadDemo">↻ &nbsp; 加载示例实验</button>
+    <div class="sidebar-foot"><span class="status-dot"></span><div>本地分析<small>数据仅在此浏览器中处理</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumbs"><a class="breadcrumb-home" href="/">科研工具箱</a><span class="chevron">/</span><span>实验工作区</span><span class="chevron">/</span><strong id="breadcrumb">分析概览</strong></div><div class="top-actions"><span id="demoBadge" class="badge demo-badge"><i></i> 示例数据</span><button class="button secondary" id="exportBtn">↓ <span>导出 Excel</span></button><button class="button primary" id="importBtn"><span class="plus">＋</span> 导入数据</button></div></header>
+    <details class="compatibility" open>
+      <summary><span class="compatibility-title">适用仪器与数据格式</span><span>仅支持指定仪器和软件导出的 .xlsx 文件</span></summary>
+      <dl class="compatibility-specs">
+        <div><dt>仪器品牌</dt><dd>Applied Biosystems（赛默飞旗下）</dd></div>
+        <div><dt>仪器型号</dt><dd>QuantStudio™ 5 Real-Time PCR System</dd></div>
+        <div><dt>反应模块</dt><dd>96-Well 0.2 mL Block</dd></div>
+        <div><dt>配套软件</dt><dd>QuantStudio™ Design &amp; Analysis Desktop Software v1.5.1</dd></div>
+      </dl>
+      <p class="compatibility-note">导入时会检测仪器型号和反应模块。请在导出前确认软件版本为 v1.5.1。</p>
+    </details>
+    <div class="content" id="content"></div>
+  </main>
+  <input type="file" id="fileInput" accept=".xlsx" multiple hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div class="drop-overlay" id="dropOverlay"><div><span>＋</span><h2>释放文件以导入</h2><p>仅支持 QuantStudio™ 5 指定配置导出的 .xlsx 文件</p></div></div>
+  <script src="vendor/xlsx.full.min.js"></script>
+  <script src="core.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
