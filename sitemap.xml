@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tools.laishoupeng.xyz/</loc>
-    <lastmod>2026-07-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -40,6 +40,14 @@
   <url>
     <loc>https://tools.laishoupeng.xyz/von-frey-pwt-calculator/</loc>
     <lastmod>2026-10-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- qPCR 相对表达分析 -->
+  <url>
+    <loc>https://tools.laishoupeng.xyz/qpcr-analysis/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
