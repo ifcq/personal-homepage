@@ -1,10 +1,6 @@
 静态个人主页入口：
 https://tools.laishoupeng.xyz/
 
-文件：
-- index.html
-- styles.css
-- favicon.svg
 
 
 主页包含六个神经科学与生物实验研究工具：
