@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e9">
+  <meta name="description" content="交互查看 V7 视觉悬崖实验装置的原始 Blender 模型，包括围栏、透明板和棋盘承托组件。">
+  <title>视觉悬崖装置｜Laishoupeng 科研工具箱</title>
+  <link rel="canonical" href="https://tools.laishoupeng.xyz/lab-equipment/visual-cliff/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../equipment.css">
+  <script type="module" src="./viewer.js"></script>
+</head>
+<body>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="返回首页">
+      <span class="brand-mark">L</span><span>LAISHOUPENG</span>
+    </a>
+    <span class="site-label">ONLINE TOOLS</span>
+  </header>
+
+  <main>
+    <nav class="equipment-trail" aria-label="当前位置">
+      <a href="../../">首页</a>
+      <span aria-hidden="true">/</span>
+      <a href="../">实验装置</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">视觉悬崖装置</span>
+    </nav>
+    <header class="equipment-heading">
+      <p class="eyebrow">VISUAL CLIFF · V7</p>
+      <h1>视觉悬崖装置</h1>
+    </header>
+
+    <div class="viewer-layout">
+      <section class="model-viewer" aria-label="视觉悬崖装置 3D 查看器">
+        <div class="model-stage" id="model-stage">
+          <img class="model-poster" src="../visual-cliff-v7.webp" width="1080" height="1080"
+               alt="视觉悬崖装置总装效果图">
+          <p class="model-message" id="model-message" role="status" hidden></p>
+          <noscript><p class="model-message">启用 JavaScript 后可查看交互式 3D 模型。</p></noscript>
+        </div>
+        <div class="viewer-toolbar">
+          <p id="model-help">拖动或按方向键旋转，滚轮、双指或 + / − 缩放</p>
+          <button class="viewer-button" id="reset-view" type="button" disabled>重置视角</button>
+        </div>
+      </section>
+
+      <aside class="model-details" aria-labelledby="model-details-title">
+        <h2 id="model-details-title">装置结构</h2>
+        <p>透明行走面下方布置深浅两区棋盘格。两区各为 250 × 400 mm，图案高差为 387 mm。</p>
+        <fieldset class="model-modes" id="model-modes" disabled>
+          <legend>展示视图</legend>
+          <button class="viewer-button" type="button" data-view="assembled" aria-pressed="true">总装</button>
+          <button class="viewer-button" type="button" data-view="cutaway" aria-pressed="false">剖视</button>
+        </fieldset>
+        <fieldset class="model-parts" id="model-parts" disabled>
+          <legend>显示组件</legend>
+          <label><input type="checkbox" value="W01_1" checked>围栏</label>
+          <label><input type="checkbox" value="T01_1" checked>透明板</label>
+          <label><input type="checkbox" value="Q01_1" checked>棋盘承托组件</label>
+        </fieldset>
+      </aside>
+    </div>
+  </main>
+
+  <footer><span>LAISHOUPENG.XYZ</span><span>TOOLS FOR RESEARCH</span></footer>
+</body>
+</html>

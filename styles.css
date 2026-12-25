@@ -621,6 +621,34 @@ main { padding: 82px 0 68px; }
 
 .tool-card:hover .tool-link span { transform: translate(3px, -3px); }
 
+.equipment-feature { margin-bottom: 18px; }
+
+.equipment-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: clamp(22px, 5vw, 70px);
+  min-height: 0;
+}
+
+.equipment-card::after { background: #d9e4ed; }
+
+.equipment-card .card-content { z-index: 1; padding: 12px 0 12px clamp(0px, 2vw, 24px); }
+.equipment-card h2 { margin-top: 0; }
+.equipment-card .card-content p { color: var(--muted); font-size: 14px; line-height: 1.75; }
+.equipment-card .tool-link { width: min(100%, 230px); margin-top: 12px; padding-top: 14px; }
+
+.equipment-image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 260px;
+  border-radius: 17px;
+  background: #26313f;
+  object-fit: cover;
+}
+
 footer {
   min-height: 88px;
   display: flex;
@@ -661,6 +689,9 @@ footer {
 @media (max-width: 430px) {
   .brand { font-size: 10px; }
   .tool-card { padding: 17px; border-radius: 19px; }
+  .equipment-card { grid-template-columns: 1fr; gap: 14px; }
+  .equipment-card .card-content { padding: 0; }
+  .equipment-image { height: 200px; grid-row: 1; }
   .tool-visual { height: 210px; }
   .recorder-visual { padding: 17px; }
   .video-frame { height: 130px; }
