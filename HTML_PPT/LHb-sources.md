@@ -40,3 +40,19 @@
 | 14 | 根据 [Narain 等，2026，图 3B](https://www.nature.com/articles/s41380-026-03843-6#Fig3) 及[图 4](https://www.nature.com/articles/s41380-026-03843-6#Fig4) 对应正文重绘。每行显示该组差异基因最多的亚区。研究报告的是小鼠表型与转录变化的关联。 | [Molecular Psychiatry · 10.4](https://www.nature.com/mp/journal-information) |
 
 第 13 页的 figv0.1 依次收录 Yang 的期刊图 1、浙江大学对 Xin 论文的配图、据 Wu 图 1 和 4 重绘的环路示意以及据 Narain 图 3B、4 和正文数据整理的图表。两张在线图另有本地示意备图。所有中英文图注及正文要点均为概述。
+
+
+## 本地图片
+
+当前放映使用下列本地副本。每个条目的第二个链接指向原始图像。
+
+- [Patricia-Molina-Molina](assets/local-media/Patricia-Molina-Molina.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2023/05/Patricia-Molina-Molina.jpg)
+- [Manuel-Mameli](assets/local-media/Manuel-Mameli.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2017/05/Manuel-Mameli.jpg)
+- [Denys-Osypenko](assets/local-media/Denys-Osypenko.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2024/06/Denys-Osypenko.jpg)
+- [Lea-Camelot](assets/local-media/Lea-Camelot.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2024/02/Lea-Camelot.jpg)
+- [Sarah-Mondoloni](assets/local-media/Sarah-Mondoloni.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2021/03/Sarah_Mondoloni.jpg)
+- [Mauro-Congiu](assets/local-media/Mauro-Congiu.jpg) · [原图](https://dnf-unil.ch/wp-content/uploads/2019/10/Mauro_Congiu.jpg)
+- [gouveia-ibrahim-2022-fig1](assets/local-media/gouveia-ibrahim-2022-fig1.webp) · [原图](https://www.frontiersin.org/files/Articles/817302/xml-images/fpsyt-13-817302-g0001.webp)
+- [baker-2015-fig1](assets/local-media/baker-2015-fig1.webp) · [原图](https://www.frontiersin.org/files/Articles/167383/xml-images/fnbeh-09-00295-g0001.webp)
+- [xin-2025-zju-figure](assets/local-media/xin-2025-zju-figure.jpg) · [原图](https://www.zju.edu.cn/_upload/article/images/69/d2/e01652ff42adb096c228dc55502a/ebaaa744-f809-4238-bd21-ffa731361c6e.jpg)
+- [yang-2025-fig1](assets/local-media/yang-2025-fig1.png) · [原图](https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-025-08807-4/MediaObjects/41586_2025_8807_Fig1_HTML.png)
