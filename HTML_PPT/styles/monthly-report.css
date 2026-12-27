@@ -1,0 +1,278 @@
+.mr-slide .heading {
+  margin-bottom: 18px;
+}
+
+.mr-slide h3 {
+  margin: 0;
+  color: #292b40;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.mr-slide .mr-stage {
+  display: grid;
+  gap: 14px;
+  height: 511px;
+  min-height: 0;
+}
+
+.mr-slide .mr-figure {
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  place-items: center;
+  background: white;
+}
+
+.mr-figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.mr-slide .mr-evidence {
+  grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+}
+
+.mr-evidence > .mr-figure {
+  padding: 10px 17px;
+}
+
+.mr-details {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 18px;
+  padding: 21px;
+}
+
+.mr-details > div + div {
+  padding-top: 16px;
+  border-top: 1px solid #e7e8ee;
+}
+
+.mr-slide .mr-details h3 {
+  color: #5253a0;
+  font-size: 18px;
+}
+
+.mr-slide .mr-details p,
+.mr-slide .mr-paper p {
+  margin-top: 6px;
+  color: #46495b;
+  font-size: 17px;
+  line-height: 1.48;
+}
+
+.mr-slide .mr-note {
+  margin-top: auto;
+}
+
+.mr-slide .mr-note p {
+  margin-top: 0;
+  color: #626575;
+  font-size: 15px;
+}
+
+.mr-slide .mr-library {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mr-paper {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+  gap: 8px;
+  min-height: 0;
+  align-items: start;
+  padding: 15px 16px;
+}
+
+.mr-paper .mr-figure {
+  height: 100%;
+  padding: 5px 0;
+}
+
+.mr-slide .mr-paper .mr-image-note {
+  margin-top: 0;
+  color: #666979;
+  font-size: 13px;
+}
+
+.mr-paper a {
+  grid-row: 5;
+  width: fit-content;
+  font-size: 14px;
+}
+
+.mr-slide .mr-model {
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.mr-pathway {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.mr-path-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mr-slide .mr-direct {
+  align-self: center;
+  margin: 38px 0 22px;
+  padding: 7px 14px;
+  border: 1px dashed #a3a5d2;
+  border-radius: 7px;
+  background: #f8f8ff;
+  color: #474987;
+  font-size: 16px;
+}
+
+.mr-circuit {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 31px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mr-circuit li {
+  position: relative;
+  display: grid;
+  min-height: 130px;
+  align-content: center;
+  gap: 9px;
+  padding: 10px 5px;
+  border: 1px solid #e0e3ec;
+  border-radius: 9px;
+  background: #f8f9fc;
+  text-align: center;
+}
+
+.mr-circuit li:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 32px;
+  transform: translateY(-50%);
+  color: #6263aa;
+  content: "→";
+  font-size: 23px;
+}
+
+.mr-circuit b {
+  color: #303252;
+  font-size: 21px;
+}
+
+.mr-circuit span {
+  color: #56596c;
+  font-size: 15px;
+  line-height: 1.48;
+}
+
+.mr-circuit li.mr-circuit-target {
+  border-color: #b8baf0;
+  background: #eeeefe;
+}
+
+.mr-slide .mr-signal {
+  align-self: center;
+  margin-top: 25px;
+  color: #484a97;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.mr-prediction {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 19px 24px;
+}
+
+.mr-slide .mr-prediction p {
+  color: #46495b;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.mr-day-seven {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mr-day-fifteen {
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+}
+
+.mr-behavior {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  min-height: 0;
+  padding: 17px 18px 15px;
+}
+
+.mr-behavior h3 span {
+  margin-right: 6px;
+  color: #5052ad;
+}
+
+.mr-slide .mr-endpoints {
+  margin-top: 5px;
+  color: #626575;
+  font-size: 16px;
+}
+
+.mr-behavior .mr-figure {
+  margin: 10px 0;
+}
+
+.mr-slide .mr-observation {
+  min-height: 45px;
+  padding: 11px 12px;
+  border-radius: 7px;
+  background: #f3f4f8;
+  color: #4c4f61;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.mr-slide .mr-highlight {
+  background: #edeeff;
+  color: #3d3e88;
+  font-weight: 650;
+}
+
+.mr-pending-grid {
+  display: grid;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  min-height: 0;
+}
+
+.mr-pending {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 10px;
+  min-height: 0;
+  padding: 17px;
+}
+
+.mr-empty {
+  display: grid;
+  place-items: center;
+  border: 1px dashed #cdd0e0;
+  border-radius: 7px;
+  background: #fbfbfd;
+  color: #626575;
+  font-size: 17px;
+}
