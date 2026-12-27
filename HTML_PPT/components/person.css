@@ -1,0 +1,53 @@
+.jc-person {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: #2b2d38;
+  font-size: 14px;
+  font-weight: 620;
+  line-height: 1.25;
+}
+.jc-person-avatar {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  width: var(--jc-avatar-size, 30px);
+  height: var(--jc-avatar-size, 30px);
+  overflow: hidden;
+  border-radius: 50%;
+  background: #e9eaef;
+}
+.jc-person-avatar::before, .jc-person-avatar::after {
+  position: absolute;
+  left: 50%;
+  content: "";
+  transform: translateX(-50%);
+  background: #a4a8b4;
+}
+.jc-person-avatar::before { top: 21%; width: 30%; height: 30%; border-radius: 50%; }
+.jc-person-avatar::after { bottom: 12%; width: 61%; height: 33%; border-radius: 50% 50% 38% 38%; }
+.jc-person-avatar img {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 32%;
+  background: #e9eaef;
+}
+.jc-person-name { overflow-wrap: anywhere; }
+.jc-contributors { display: grid; gap: 6px; padding: 0; margin: 0 0 8px; list-style: none; }
+.jc-contributor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid #edf0f3;
+}
+.jc-contributor-people { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; }
+.jc-contributor .jc-person { --jc-avatar-size: 23px; font-size: 12px; }
+.jc-contributor p { color: #414554; }
+@media (max-width: 560px) { .jc-contributor { grid-template-columns: minmax(0, 1fr); gap: 4px; } }

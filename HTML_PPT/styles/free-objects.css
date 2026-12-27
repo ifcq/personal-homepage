@@ -1,0 +1,6 @@
+.jc-free-object { position: absolute; z-index: 2; }
+.jc-free-object > * { width: 100%; height: 100%; }
+.jc-free-text { display: block; font: 26px/1.25 Inter, "Microsoft YaHei", sans-serif; overflow-wrap: anywhere; }
+.jc-free-object > .jc-person { height: auto; }
+.jc-free-object > .jc-paper-reference { height: auto; }
+.jc-free-object > .jc-free-image { display: block; object-fit: contain; }

@@ -1,0 +1,50 @@
+.jc-slide button.jc-fig {
+  display: grid; width: 100%; height: 100%; grid-template-rows: minmax(0,1fr) auto; min-width: 0; min-height: 0;
+  padding: 0; overflow: hidden; border: 1px solid #dfe1ea; border-radius: 12px;
+  background: white; color: #202436; text-align: left; cursor: zoom-in;
+  transition: box-shadow .16s,border-color .16s;
+}
+.jc-slide button.jc-fig:hover { border-color: #a3a6d7; box-shadow: 0 4px 16px #2728460b; }
+.jc-slide button.jc-fig:focus-visible,.jc-gallery-action:focus-visible { outline: 3px solid #8385de; outline-offset: 2px; }
+.jc-fig-picture { display: grid; grid-template: minmax(0,1fr)/minmax(0,1fr); min-height: 0; min-width: 0; padding: 10px; }
+.jc-fig-picture img { grid-area: 1/1; width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: contain; }
+.jc-fig-picture .jc-fig-backup { z-index: 1; background: white; }
+.jc-fig-error { place-self: center; color: #646a7e; font-size: 15px; }
+.jc-fig-caption { display: flex; gap: 13px; align-items: center; border-top: 1px solid #ebecf1; padding: 14px 16px; font-size: 16px; line-height: 1.4; }
+.jc-fig-caption strong { font: 670 15px/1.3 Inter,Arial,sans-serif; color: #5558ad; white-space: nowrap; }
+.jc-fig-total { margin-left: auto; font-size: 13px; white-space: nowrap; color: #666982; }
+.jc-dialog.jc-dialog-figure { width: min(1580px,96vw); margin: auto; }
+.jc-dialog-figure .jc-dialog-box { padding: 0; max-height: none; }
+.jc-gallery { height: min(92dvh,1080px); display: grid; grid-template-rows: auto minmax(0,1fr); }
+.jc-gallery-toolbar { display: flex; align-items: center; gap: 9px; padding: 13px 62px 13px 18px; border-bottom: 1px solid #e7e8ef; }
+.jc-gallery-name { flex: 1; color: #5153a1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.jc-gallery-count { font: 500 14px/1.3 Arial,sans-serif; font-variant-numeric: tabular-nums; color: #51566a; }
+.jc-gallery-toolbar button.jc-gallery-action { padding: 0 9px; min-width: 33px; height: 33px; border-radius: 7px; border: 1px solid #dedfe8; background: white; font: 21px/1 Arial,sans-serif; color: #474b62; cursor: pointer; }
+.jc-gallery-toolbar button.jc-gallery-action:first-of-type { font-size: 13px; }
+.jc-gallery-toolbar button.jc-gallery-action:hover { background: #f1f2fd; color: #4444ac; }
+.jc-gallery-body { display: grid; grid-template: minmax(0,1fr)/minmax(0,1fr) clamp(315px,29vw,420px); }
+.jc-gallery-view { overflow: hidden; touch-action: pan-y pinch-zoom; user-select: none; }
+.jc-gallery-view .jc-fig-picture { height: 100%; width: 100%; padding: 16px; }
+.jc-gallery-view.is-zoomed { overflow: auto; touch-action: auto; }
+.jc-gallery-view.is-zoomed .jc-fig-picture { height: 200%; width: 200%; }
+.jc-gallery-text { padding: 24px; background: #f9fafe; border-left: 1px solid #e3e5ed; overflow-y: auto; overscroll-behavior: contain; }
+.jc-gallery-text h2 { margin: 6px 0 15px; font-size: 21px; line-height: 1.45; }
+.jc-gallery-text p.jc-fig-en { color: #676c80; font-size: 12.5px; line-height: 1.5; }
+.jc-fig-credit, .jc-fig-source { font-size: 13px; color: #626885; }
+.jc-fig-source { margin: 14px 0; }
+.jc-fig-source a { color: #5355a9; text-decoration: none; }
+.jc-gallery-text .jc-paper-reference { background: white; }
+.jc-gallery-text .jc-paper-reference summary { padding: 11px 24px 11px 11px; }
+@media (max-width: 760px) {
+  .jc-gallery-body { grid-template: 54% minmax(0,1fr)/minmax(0,1fr); }
+  .jc-gallery-text { padding: 15px; border: 0; border-top: 1px solid #e3e5ed; }
+  .jc-gallery-toolbar { padding-left: 9px; padding-right: 53px; gap: 5px; font-size: 13px; }
+  .jc-gallery-view .jc-fig-picture { padding: 6px; }
+}
+.depression .dep-grid.dep-gallery { grid-template-columns: minmax(0,1.36fr) minmax(0,1fr); gap: 32px; }
+.depression .dep-argument { display: flex; flex-direction: column; justify-content: space-evenly; gap: 10px; min-height: 0; }
+.depression .dep-point { display: grid; gap: 8px; }
+.depression .dep-point h3 { font-size: 21px; }
+.depression .dep-point p { font-size: 16px; line-height: 1.55; }
+.depression .dep-point .jc-paper-card { background: #fafbfe; }
+.depression .dep-point .jc-paper-byline { font-size: 11px; }

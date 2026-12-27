@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img"><title>应激持续时间改变 LHb 神经元的自噬反应</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#7376be"/></marker></defs><rect width="1200" height="680" fill="white"/><g font-family="Arial,Microsoft YaHei,sans-serif" fill="#20263b"><text x="52" y="54" fill="#666aac" font-size="22" font-weight="bold">YANG ET AL.    /    NATURE    2025                                    FIG. 1e–i    ·    结果示意（重绘）</text><text x="52" y="121" font-weight="bold" font-size="42">应激持续时间改变 LHb 神经元的自噬反应</text><path d="M52 155H1148M52 590H1148" stroke="#dce0ec" stroke-width="2"/><g text-anchor="middle">
+<rect x="52" y="190" width="526" height="350" rx="22" fill="#edf7f5"/><rect x="622" y="190" width="526" height="350" rx="22" fill="#f2f2fc"/>
+<g font-size="31" font-weight="bold"><text x="315" y="247">急性应激</text><text x="885" y="247">慢性应激</text></g>
+<g font-size="22" fill="#646c82"><text x="315" y="285">单次束缚</text><text x="885" y="285">反复束缚</text></g>
+<path d="M315 405V325m-37 37 37-37 37 37" stroke="#17817a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M885 325V405m-37-37 37 37 37-37" stroke="#585bbb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g font-size="39" font-weight="bold"><text x="315" y="470" fill="#116a64">自噬增强</text><text x="885" y="470" fill="#5254a1">自噬减弱</text></g>
+<g font-size="22" fill="#4d566e"><text x="315" y="510">LC3 斑点荧光增强</text><text x="885" y="510">LC3 斑点荧光减弱</text></g></g><text x="52" y="640" font-size="23" fill="#626c85">小鼠 LHb  ·  与未应激对照相比，箭头仅表示变化方向。</text></g></svg>

@@ -1,0 +1,70 @@
+html, body { margin: 0; background: #eceef2; }
+body { font-family: Inter, "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; color: #20212a; }
+.reveal-viewport { background-color: #eceef2; }
+.jc-slide, .jc-slide * { box-sizing: border-box; }
+.jc-slide { position: relative; width: 100%; height: 720px; display: flex; flex-direction: column; padding: 0 44px; overflow: hidden; background: #f8f9fb; color: #20212a; line-height: normal; text-align: left; font-synthesis: none; }
+.jc-slide a { color: #5354a9; text-decoration: none; }
+.jc-slide a:hover { text-decoration: underline; }
+.jc-slide button { font: inherit; cursor: pointer; }
+.jc-slide button:disabled { visibility: hidden; }
+.reveal .progress { color: #6263ca; }
+.jc-slide header { height:54px; flex:none; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #e3e5ea; color:#656777; font-size:13px; letter-spacing:.04em; }
+.jc-slide .crumb { display:flex; align-items:center; gap:10px; }
+.jc-slide .mark { width:20px; height:20px; border-radius:6px; background:#6263ca; display:inline-grid; place-items:center; color:white; font-size:12px; font-weight:750; }
+.jc-slide .sep { color:#a7a9b3; }
+.jc-slide h1, .jc-slide h2, .jc-slide p { margin:0; }
+.jc-slide h2 { font-size:32px; letter-spacing:-.8px; font-weight:720; line-height:1.22; }
+.jc-slide .heading { margin:19px 0 13px; display:flex; justify-content:space-between; align-items:flex-end; }
+.jc-slide .subtitle { font-size:15px; color:#686b78; margin-top:6px; }
+.jc-slide footer { position:absolute; bottom:0; left:44px; right:44px; height:36px; display:flex; justify-content:space-between; align-items:center; border-top:1px solid #e3e5ea; color:#777987; font-size:11.5px; }
+.jc-slide .panel { background:#fff; border:1px solid #e1e3ea; border-radius:12px; box-shadow:0 1px 2px #14172a06; }
+.jc-slide .tag { font-size:11px; font-weight:650; letter-spacing:.03em; color:#5759b4; background:#ededff; padding:3px 7px; border-radius:5px; white-space:nowrap; }
+.jc-slide .muted { color:#6c6e7c; }
+.jc-slide .cover { flex:1; display:grid; grid-template-columns:1.62fr 1fr; gap:46px; align-items:center; padding-bottom:44px; }
+.jc-slide .cover h1 { font-size:52px; line-height:1.24; letter-spacing:-1.7px; max-width:740px; margin:22px 0 15px; }
+.jc-slide .english { font-size:22px; line-height:1.4; letter-spacing:-.3px; color:#56596a; max-width:690px; }
+.jc-slide .covermeta { font-size:17px; line-height:1.7; margin-top:25px; }
+.jc-slide .coveraside { padding:25px; }
+.jc-slide .coveraside .journal { font-family:Georgia,serif; font-size:38px; line-height:1.08; letter-spacing:-1px; color:#24243a; }
+.jc-slide .coveraside dl { margin:20px 0 0; font-size:14px; }
+.jc-slide .coveraside dt { font-size:12px; color:#747687; margin-top:17px; }
+.jc-slide .coveraside dd { margin:5px 0; line-height:1.5; }
+.jc-slide .results { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(2,minmax(0,1fr)); height:520px; gap:12px; }
+.jc-slide .team { display:grid; grid-template-columns:310px 1fr; gap:14px; height:496px; }
+.jc-slide .institutes { padding:18px; }
+.jc-slide .institutes h3 { font-size:21px; line-height:1.3; margin:9px 0 5px; }
+.jc-slide .institutes p { font-size:14px; line-height:1.5; }
+.jc-slide .instlist { display:grid; gap:12px; margin-top:18px; }
+.jc-slide .inst { display:flex; gap:8px; font-size:13px; line-height:1.45; }
+.jc-slide .num { flex:none; border:1px solid #dddfe8; border-radius:5px; width:22px; height:22px; text-align:center; line-height:20px; font-size:11px; color:#636679; }
+.jc-slide .authors { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(5,1fr); gap:8px; }
+.jc-slide .person { display:flex; gap:10px; align-items:center; padding:9px 11px; min-width:0; }
+.jc-slide .person h3 { margin:0 0 4px; font-size:15px; line-height:1.22; }
+.jc-slide .person p { font-size:12.5px; line-height:1.35; color:#5d6070; }
+.jc-slide .person .aff { font-size:10px; color:#858897; margin-left:4px; }
+.jc-slide .person.lead { border-color:#c7c8ef; }
+.jc-slide .library { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(4, 119px); gap:9px; }
+.jc-slide .smallnote { font-size:12px; color:#747688; }
+.jc-slide .nav { display:flex; gap:5px; align-items:center; }
+.jc-slide .nav button { border:1px solid #dedfe8; background:white; color:#65677a; border-radius:6px; font-size:12px; padding:3px 8px; }
+.jc-slide .nav button:hover { color:#4d50b0; border-color:#aaa9e0; }
+.jc-slide.is-figures .crumb, .jc-slide.is-figures .nav { display:flex; align-items:center; gap:10px; }
+.jc-slide.is-figures .mark { width:20px; height:20px; border-radius:6px; background:#6263ca; display:grid; place-items:center; color:white; font-weight:750; }
+.jc-slide.is-figures .heading { margin:19px 0 17px; }
+.jc-slide.is-figures h2, .jc-slide.is-figures h3, .jc-slide.is-figures p { margin:0; }
+.jc-slide.is-figures h2 { font-size:32px; letter-spacing:-.7px; line-height:1.2; }
+.jc-slide.is-figures .subtitle { font-size:16px; color:#686b78; margin-top:7px; }
+.jc-slide.is-figures .columns { display:grid; gap:13px; height:505px; min-height:0; }
+.jc-slide.is-figures .three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.jc-slide.is-figures .two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.jc-slide.is-figures footer { position:absolute; bottom:0; left:44px; right:44px; height:36px; display:flex; align-items:center; justify-content:space-between; border-top:1px solid #e3e5ea; color:#777987; font-size:12px; gap:10px; }
+.jc-slide.is-figures .note { padding:15px; }
+.jc-slide.is-figures .note p { font-size:15px; }
+.jc-slide.is-figures .nav button { padding: 5px 10px; }
+.jc-slide.is-comparison .library { grid-template-rows: repeat(4, 125px); }
+.jc-slide.is-comparison .heading { margin: 16px 0 12px; }
+
+.jc-slide .authors .person { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
+.jc-slide .author-label { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.jc-slide .author-label .jc-person { --jc-avatar-size: 32px; }
+.jc-slide .authors .person > p { padding-left: 40px; }
